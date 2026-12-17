@@ -7,6 +7,9 @@
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="lib/scrollmap.css">
         <link rel="stylesheet" href="https://use.typekit.net/wtw1xlq.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://use.typekit.net/wtw1xlq.css">
 
     </head>
 
@@ -64,6 +67,16 @@
                     <img class = "fit" src="assets/font.png">
                     <p>To mimic the feeling of the <a href="https://fontsinuse.com/uses/7035/the-grand-budapest-hotel-poster-and-props">font in the movie</a>, the map uses <a href= "https://fonts.adobe.com/fonts/archer?query=archer#fonts-section">Archer</a>, a font designed by Jonathan Hoefler. </p>
                 </div>
+                <div class = "center">
+                    <p>Specifically, several fonts within the Archer family is used to show different levels of geographical information. For example, the land and water uses Archer Semibold, a font with heavier weights and bold style to convey a concrete feeling. In contrast, the building lebels, on a lower level, uses Archer Book Italic, a font with slightly lighter weight and italic style. The transit is considered as a lower level, and in this case, Archer Extra Light is used to show a lighter font and avoid being to distracting.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class = "center">
+                    <img class = "fit" src="assets/texture.png">
+                    <p>The water-color texture is achieved by using granular color differences for terrains and seas. </p>
+                </div>
             </div>
 
             <div class="scroll-container">
@@ -76,25 +89,25 @@
                 <div class = "foreground-item">
                     <div class="row">
                         <div class = "center background-transparent rounded">
-                            <p class="no-margin">Sphere-level: The pink and blue contrast mimics the gift boxes in the movie. The bathymetry map is applied to make the blue more dynamic (and more informative, I guess?)</p>
+                            <p class="no-margin">Sphere-level: The pink and blue contrast mimics the gift boxes in the movie. The bathymetry map is applied to make the blue more dynamic. The pink color varies to show the complexity of the terrains. Both colors convey a water color texture on the map</p>
                         </div>
                     </div>
 
                     <div class="row">
                         <div class = "center background-transparent rounded">
-                            <p class="no-margin">Area-level: The road networks pop up. The yellow provides a bright feeling in addition to the pink due to its hue</p>
+                            <p class="no-margin">Area-level: The road networks pop up. The yellow provides a bright feeling contrasting to the pink background. Dark red referred to national parks to distinct from the overall light pink.</p>
                         </div>
                     </div>
 
                     <div class="row">
                         <div class = "center background-transparent rounded">
-                            <p class="no-margin">City-level: The road network clearly stands out. The blue (cold) color balances the overly warm feeling (so the map is not too hot -- a pun here!)</p>
+                            <p class="no-margin">City-level: The road network clearly stands out. The blue (cold) color of water balances the overly warm feeling of the terrains</p>
                         </div>
                     </div>
 
                     <div class="row">
                         <div class = "center background-transparent rounded">
-                            <p class="no-margin">Street-level: Darker background, so buildings could stand out. Buildings use lighter pink color from the Hotel in the movie (it's the upper level pink on that building I believe, so it's still pink but could be differentiated from the background)</p>
+                            <p class="no-margin">Street-level: the pink background is intentionally to be set as darker, so pink buildings could have a higher contrast. Buildings use lighter pink color from the Hotel in the movie to represent a warm and a bit surreal feeling.</p>
                         </div>
                     </div>
                 </div>
@@ -102,28 +115,23 @@
 
             <div class="row">
                 <div class="center-wide">
-
                     <div class="slideshow-container">
 
                         <div class="slide">
                             <img src="assets/city_1.png" class="fit">
-                            <p class="caption">Guangzhou, China</p>
+                            <p class="caption">Guangzhou, China. The city showcase the clear water system represented by the blue color. At the same time, the color of the terrains and the road networks are clear to see</p>
                         </div>
                         <div class="slide">
                             <img src="assets/city_2.png" class="fit">
-                            <p class="caption">Tokyo, Japan</p>
-                        </div>
-                        <div class="slide">
-                            <img src="assets/city_3.png" class="fit">
-                            <p class="caption">Barcelona, Spain</p>
+                            <p class="caption">Tokyo, Japan. This is an example showing the complex and dense road networks. The yellow color the map considers ensure even the small roads could stand out from the backrgound. The width of the lines indicate different levels of the road networks. </p>
                         </div>
                         <div class="slide">
                             <img src="assets/city_4.png" class="fit">
-                            <p class="caption">San Francisco, United States of America</p>
+                            <p class="caption">San Francisco, United States of America. This map shows how the parks, harbors, and transit lines are integrated in the map. The transit lines (on the upper right) choose similar color to the road networks for a consistent asethetic. Meanwhile, the transit lines are not overly bright to distract viewers attention (but different from the background blue at the same time for viwers who are interested)</p>
                         </div>
                         <div class="slide">
-                            <img src="assets/city_5.png" class="fit">
-                            <p class="caption">Budapest, Hungary (By the way, the movie was not filmed in the city though...)</p>
+                            <img src="assets/rural_1.png" class="fit">
+                            <p class="caption">Guangxi, China. This map shows the darker red terrain for national parks with clear details about the terrians. The contrast between the dark red and the lighter background ensure the visual consistency but also provide distinct information </p>
                         </div>
                         <a class="prev" >&#10094;</a>
                         <a class="next" >&#10095;</a>
@@ -133,7 +141,6 @@
                             <span class="dot" id="2"></span>
                             <span class="dot" id="3"></span>
                             <span class="dot" id="4"></span>
-                            <span class="dot" id="5"></span>
                         </div>
                     </div>
                 </div>
@@ -144,10 +151,6 @@
                     <p>Now, feel free to explore this world blended with real and surreal by yourself!</p>
                     <iframe width='100%' height='600px' src="https://api.mapbox.com/styles/v1/shiweimo/cmwnp6k2f00te01s49ar77983.html?title=false&access_token=pk.eyJ1Ijoic2hpd2VpbW8iLCJhIjoiY213MDRjbzh4MDM3ZDM1b2Ntc2V4OGNxcSJ9.4JqvJepXaRDJr1-M65iyeQ&zoomwheel=false#0/0/0" title="Version 1" style="border:none;"></iframe>
                 </div>
-            </div>
-
-            <div class = "center">
-                    <img src="assets/dialogue.png" class="fit">
             </div>
 
             <div class="row no-margin">
