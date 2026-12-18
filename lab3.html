@@ -47,38 +47,98 @@
     </dialog>
     </div>
     </nav>
-	
-    
+
     <div class="container">
         <div class="row">
-            <div class="col-md-8">
+            <div class="col">
                 <h2 class="portfolio-title p-3">The World of Yes/today</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class = "row">
+        <div class="col-2">
+            <nav id="navbar-example3" class="h-100 align-items-stretch pe-4 border-end">
+                <nav class="nav nav-pills flex-column">
+                    <a class="nav-link" href="#item-7">Intro</a>
+                    <a class="nav-link" href="#item-8">Design</a>
+                    <a class="nav-link" href="#item-9">Product</a>
+                </nav>
+            </nav>
+        </div>
+        <div class="col-10">
+        <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-smooth-scross="true" class="scrollspy-examle-2" tabindex="0">
+            <div id="item-7">
+                <h3 class="p-3">Intro</h3>
                 <p class="p-3">
-                    This is the third assignment of GEOG572, which is about desigining a map inspired from artistic works. We would need to deconstruct the artistic styles into sepecific elements such as colors, texture, type font, and apply them to the map. Litterary, creating a map version of the artworks.
+                    This is another assignment from GEOG572, which is about designing a map inspired by artistic works. We were required to consider the texture, color, form, and type for different map components (e.g., roads, boundaries, buildings).
                 </p>
                 <p class="p-3">
-                    I decided to go with Wed Anderson's <i>The Grand Budapest Hotel</i> for its impressive color scheme. The title is inspired by Stefan Zweig's book, <i>The World of Yesterday</i>, which is considered to be related to the movie, both of which contain a reminiscent of the good old past.
+                    I decided to go with Wes Anderson's The Grand Budapest Hotel for its impressive color scheme. The title of the assignment is inspired by Stefan Zweig's book, The World of Yesterday, which was also related to reminiscences of the good old past. 
                 </p>
                 <p class="p-3">
-                    Meanwhile, I also tried to overly attributing meanings to these colors (something like pink is a color blending real and surreal, and a good, warm feeling of dewlling!) (which probably not that meaningful in the orginial movie though).
+                    The spec sheet introduced some initial ideas.
                 </p>
                 <div class="col p-3">
+                    <img src="assets/lab_3_example_4.png" class="img-fluid">
+                </div>
+            </div>
+            <div id="item-8">
+                <h3 class="p-3">Design</h3>
+                <h4 class="p-3">Color</h4>
+                <p class="p-3">
+                    The aspect that I focused on a lot is the color combination of the map. Initially, I was thinking about a dark background, using the color from the dark mountain on the poster of the movie. In contrast, buildings would use pink so they could be highlighted from the background while also being meaningfully related to the movie (the hotel has an iconic pink color!).  
                     <img src="assets/lab_3_example_1.png" class="img-fluid">
-                </div> 
+                </div>
                 <p class="p-3">
-                    Similar to my previous cartography experience, in actual ploting, things are not as going as planned but the process turned out to be very fun and spontaneous, which bring some interesting color combinations that I have not considered before!
+                    However, similar to my previous cartography experience, in actual plotting, things turned out to be fun and spontaneous, which brought some interesting color combinations that I have not considered before!      
+                <p class="p-3">
+                    For example, the pink looks better as a land background compared to a dark background. The pink and blue contrast also fits the design of the box in the movie (another far-fetched interpretation of the color: the world is a gift box to us!)             
                 </p>
                 <p class="p-3">
-                    For example, initially I was considering using dark color for the terrain and background, but later on I feel that pink (which originally is considered to represent buildings) background look good!
+                    I also fine-tuned the colors of the sea because I found the original blue too static and monotonous. So I used the bathymetric data for different degrees of blue to bring granularity and a more dynamic feeling to the color.  
                 </p>
-                <div class="col p-3">
-                    <img src="assets/lab_3_example_2.png" class="img-fluid">
-                </div> 
+                <div id = "carouselPeek" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items-peek: 3rem; --bs-carousel-items-gap: 1rem;">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0">Compare the colors</h5>
+                        <div>
+                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+                                <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+                                <span class="carousel-icon-next" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class = "carousel-inner">
+                        <div class="carousel-item"><img src="lab 3/assets/picture_3.png" class="d-block w-100 rounded-5"></div>
+                        <div class="carousel-item"><img src="assets/lab_3_example_5.png" class="d-block w-100 rounded-5"></div>
+                    </div>
+                </div>
+                <h4 class="p-3">Texture</h4>
                 <p class="p-3">
-                    I also fine tuned the colors of the sea because I found the orginal blue is too static and monotous. So I used the bathmeter data for different degree of blue to bring granularity.
+                    Initially I was thinking about a watercolor-like texture for the map. In other words, I don't want the map to be very concrete and solid, and the watercolor style would be better to present a bit of a surreal feeling like the hotel building in the movie.           
                 </p>
                 <p class="p-3">
-                    More details about the design and font, and color choices on the map, please feel free to check the page.
+                    After plotting the color on the land and blue on the water, the granularity shown on the map seems to add this watercolor feeling to the map naturally. So, I kept it as it is.
+                </p>
+                <h4 class="p-3">Font</h4>
+                <p class="p-3">
+                    Inspired by the movie poster, I used the font family of "Archer." As a serif font, the Archer convey a feeling of elegantly industrialized feeling and remains concise and neat at the same time. (In fact, this website is also using Archer!)
+                </p>
+                <p class="p-3">
+                    For the map, I assigned different font types from the family according to the levels of information. For example, for higher-level information such as land and water, the font type is Archer Semibold, which has a slightly heavy weight and a bold-like feeling.
+                </p>
+                <p class="p-3">
+                    In comparison, for lower levels such as building labels, Archer Book Italic is used, which is thinner than the bold font and could convey a less heavy feeling (which also aligns with the levels of information).
+                </p>
+            </div>
+            <div id="item-9">
+                <h3 class="p-3">Product</h3>
+                <p class="p-3">
+                    Interested in what it looks like? Feel free to click the link to explore!
                 </p>
                 <a class="icon-link icon-link-hover p-3" href="lab 3/lab3.html">
                     The World of Yes/today
@@ -89,7 +149,7 @@
             </div>
         </div>
     </div>
-
+    </div>
 
 
     <!--put your external script links here-->

@@ -53,24 +53,65 @@
         <div class="row">
             <div class="col">
                 <h2 class="portfolio-title p-3">The Price of Knowledge</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class = "row">
+        <div class="col-2">
+            <nav id="navbar-example3" class="h-100 align-items-stretch pe-4 border-end">
+                <nav class="nav nav-pills flex-column">
+                    <a class="nav-link" href="#item-1">Intro</a>
+                    <a class="nav-link" href="#item-2">Design</a>
+                    <a class="nav-link" href="#item-3">Product</a>
+                </nav>
+            </nav>
+        </div>
+        <div class="col-10">
+        <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-smooth-scross="true" class="scrollspy-examle-2" tabindex="0">
+            <div id="item-1">
+                <h3 class="p-3">Intro</h3>
                 <p class="p-3">
-                    With a strong interests in anything relating to books, I was considering doing my first assignment of GEOG572 relating to bookstores. Admittedly, I really enjoyed the designs of the <a href="https://www.midwestbooksellers.org/indie-bookstore-roadmap">Midwest Indie Bookstore Roadmap</a>.
+                    This is an assignment for GEOG572:Graphic Design in Cartography, which is about creating a story map using available data.
+                <p class="p-3">
+                    With a strong interests in anything relating to books, I was considering narrowing down my topic to something to bookstores. Admittedly, I really enjoyed the designs of the <a href="https://www.midwestbooksellers.org/indie-bookstore-roadmap">Midwest Indie Bookstore Roadmap</a>.
                 </p>
                 <p class="p-3">
-                    However, after realizing how difficult it is to find available dataset, my focus changed to public libraries, and fortunate enough, I found the Public Libraries Survey (PLS) from<a href="https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls"> IMLS</a> with geolocation data available.
+                    However, after realizing the difficulty of accessing data, my focus switched to public libraries, and fortunate enough, I found the Public Libraries Survey (PLS) from<a href="https://www.imls.gov/research-evaluation/surveys/public-libraries-survey-pls"> IMLS</a> with geolocation data available.
                 </p>
                 <p class="p-3">
-                    Begin with a rough idea about the difficulty of the fundings and operation costs of public libraries in the U.S., I drafted what the infograph should look like.
+                    My focus concentrated on the disparities between rural and urban public libraries in the U.S. regarding their funding, costs, and resources.
+                </p>
+                <p class="p-3">
+                    Begin with a rough idea, I drafted my initial ideas.
                 </p>
                 <div class="col p-3">
                     <img src="assets/lab_1_draft.png" class="img-fluid">
                 </div>  
+            </div>
+            <div id="item-2">
+                <h3 class="p-3">Design</h3>
+                <h4 class="p-3">Data Visualization</h4>
                 <p class="p-3">
-                    In the actual mapping process, I also tried add some more perspective to understand the situations, including the total circulations of libraries on a state level. 
+                    In the mapping process, I tried to present the information creatively, where I incorporated various visual elements including infographic large numbers and pictographs. In addition, for intuitive interpretations, I also used R to plot bar graphs and a bivariate correlation plot.
+                </p>
+                <h4 class="p-3">Map Design</h4>
+                <p class="p-3">
+                    When presenting the maps, I picked the Modern Antique Map as the base map to fit the overall aesthetic style of the topic and the background color of the storymap page.
+                </p>
+                <p class="p-3">
+                    To present data on maps, I was considering using the size and color to present the bivariate relationships on the maps at the library level (each library as a single point on the map) and state level (by aggregating the data on ArcGIS).
+                </p>
+                <h4 class="p-3">Color</h4>
+                <p class="p-3">
+                    When considering the color, I was inspired by Prof. Robert Roth regarding using consistent colors across the whole story. Instead of considering the classical purple/green distinction for the rural/urban, I picked red and green with low saturation as alternatives for an appealing visual feel, and the two colors are also distinguishable on the light yellow map.
                 </p>
                 <div class="col p-3">
                     <img src="assets/lab_1_example_1.png" class="img-fluid">
                 </div> 
+            </div>
+            <div id="item-3">
+                <h3 class="p-3">Product</h3>
                 <p class="p-3">
                     Interested in what it looks like? Feel free to click the link to explore!
                 </p>
@@ -83,8 +124,7 @@
             </div>
         </div>
     </div>
-
-
+    </div>
 
     <!--put your external script links here-->
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>

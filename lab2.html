@@ -48,34 +48,52 @@
     </div>
     </nav>
 	
-    
     <div class="container">
         <div class="row">
-            <div class="col-md-8">
-                <h2 class="portfolio-title">Grad Student's Day Off</h2>
+            <div class="col">
+                <h2 class="portfolio-title p-3">Grad Student's Day Off</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class = "row">
+        <div class="col-2">
+            <nav id="navbar-example3" class="h-100 align-items-stretch pe-4 border-end">
+                <nav class="nav nav-pills flex-column">
+                    <a class="nav-link" href="#item-4">Intro</a>
+                    <a class="nav-link" href="#item-5">Design</a>
+                    <a class="nav-link" href="#item-6">Product</a>
+                </nav>
+            </nav>
+        </div>
+        <div class="col-10">
+        <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-smooth-scross="true" class="scrollspy-examle-2" tabindex="0">
+            <div id="item-4">
+                <h3 class="p-3">Intro</h3>
                 <p class="p-3">
-                    This is another assignment for GEOG572, which is about designing a route for a theme. The title shows how I was heavily influenced by the movie <i>Ferris Bueller's Day Off</i>.
+                    This is another assignment for GEOG572, which is about designing a guided tour with a clear theme. The title shows how I was heavily influenced by the movie <i>Ferris Bueller's Day Off</i>, which I happened to know in GEOG572!
                 </p>
                 <p class="p-3">
-                    In fact even the theme is aligned. The map is about how a grad student, could (and should) take a day off, just by walking around their residential area (low-cost, time-saving, budget choice!).
+                    In fact, even the theme of my tour is aligned with the movie (spoiler alert). The tour I designed is about how a grad student could (and should) take a day off, just by walking around their residential area (a low-cost and time-saving choice!).
                 </p>
                 <p class="p-3">
-                    I exploited the good places near my apartment to fit the time limitation (the assignment requires less than 2 hours by walking). I was also trying to make the map as visually appealing as possible, so I spent a lot of time on the color scheme and the layout of the map.
+                    I exploited the good places near my apartment to fit the time limitation (the assignment requires less than 2 hours by walking).
                 </p>
                 <p class="p-3">
-                    This is the draft about the initial plan. I tried to make it fun by sharing some personal anecdotes about these locations.
+                    This is the draft of the initial plan. I tried to make it fun by sharing some personal anecdotes about these locations.
                 </p>
                 <div class="col p-3">
                     <img src="assets/lab_2_draft.png" class="img-fluid">
                 </div>
+            </div>
+            <div id="item-5">
+                <h3 class="p-3">Design</h3>
+                <h4 class="p-3">Route Design</h4>
                 <p class="p-3">
-                    After the plan and great feedback from my cohorts and Prof. Rob, I took a walk to explore the points by order, using the ArcGIS Field Maps app on my phone to record geodata, pictures, and sound, and even videos for the following edits!
+                    To highlight the daily life of a grad student, I considered the route to cover multiple spots for various activities, including farmyard visits, hiking, and a grocery trip (my first version even includes a stop at Whole Foods but was removed after...).        
                 </p>
-                <div class="col p-3">
-                    <img src="assets/lab_2_example_2.png" class="img-fluid", height="100px", width="50%">
-                </div>
                 <p class="p-3">
-                    When organizing the route, I was inspired by Prof. Robert Roth about the emotion experience of the trip. Therefore I set my final stop at a harbor by the lake, at a beutiful time (ideally, sunset) where the emotion could reach a climax at the end of the journey with the stunning and breath-taking view.
+                    Meanwhile, I was inspired by Prof. Robert Roth about the emotional experience of the trip. The current route sets the final stop at a harbor by the lake, at a beautiful time (ideally, sunset) when the emotion could reach a climax at the end of the trip with the stunning and breathtaking view.
                 </p>
                 <p class="p-3">
                     So the route is not just about walking between different places, but also about how the emotions are reacting to different places. And the fluctuation of emotion is what the route design needs to orchestrate. 
@@ -83,6 +101,19 @@
                 <div class="col p-3">
                     <img src="assets/lab_2_example_1.png" class="img-fluid">
                 </div>
+                <h4 class="p-3">Data Visualization</h4>
+                <p class="p-3">
+                    I plot the point-level data on the base map. The points are numbered to show the order, and there are lines connecting the dots to make the points visually connected.
+                </p>
+                <div class="col p-3">
+                    <img src="assets/lab_2_example_2.png" class="img-fluid", height="100px", width="50%">
+                </div>
+                <p class="p-3">
+                    The map is then integrated into a map tour sidecar in ArcGIS StoryMap to present details of each point in order interactively. Viewers could see the points on the map and the corresponding pictures and text of the points, making the viewing process less boring and more engaging.
+                </p>
+            </div>
+            <div id="item-6">
+                <h3 class="p-3">Product</h3>
                 <p class="p-3">
                     Interested in what it looks like? Feel free to click the link to explore!
                 </p>
@@ -94,6 +125,7 @@
                 </a>
             </div>
         </div>
+    </div>
     </div>
 
 
